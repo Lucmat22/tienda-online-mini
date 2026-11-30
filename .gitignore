@@ -1,0 +1,5 @@
+node_modules/
+data/productos.json
+data/pedidos.json
+*.tmp
+.DS_Store

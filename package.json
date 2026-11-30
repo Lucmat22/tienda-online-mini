@@ -1,0 +1,12 @@
+{
+  "name": "tienda-online-mini",
+  "version": "1.0.0",
+  "description": "Tienda en linea pequena con catalogo, carrito y checkout",
+  "type": "commonjs",
+  "main": "src/servidor.js",
+  "scripts": {
+    "start": "node src/servidor.js",
+    "test": "node --test"
+  },
+  "license": "MIT"
+}
