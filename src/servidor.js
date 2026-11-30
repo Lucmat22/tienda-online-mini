@@ -156,8 +156,8 @@ const servidor = http.createServer(async (req, res) => {
     }
     return enviarJson(res, 404, { error: "Ruta de admin no encontrada" });
   }
-  if (req.method === "GET" && (ruta === "/" || ruta === "/index.html")) {
-    const archivo = path.join(__dirname, "..", "public", "index.html");
+  if (req.method === "GET" && (ruta === "/" || ruta === "/index.html" || ruta === "/admin.html")) {
+    const archivo = path.join(__dirname, "..", "public", ruta === "/admin.html" ? "admin.html" : "index.html");
     if (fs.existsSync(archivo)) {
       res.writeHead(200, { "Content-Type": "text/html; charset=utf-8" });
       return res.end(fs.readFileSync(archivo, "utf8"));
@@ -172,7 +172,7 @@ const servidor = http.createServer(async (req, res) => {
       return res.end(fs.readFileSync(archivo, "utf8"));
     }
   }
-  if (req.method === "GET" && (ruta === "/app.js" || ruta === "/styles.css")) {
+  if (req.method === "GET" && (ruta === "/app.js" || ruta === "/styles.css" || ruta === "/admin.js")) {
     const archivo = path.join(__dirname, "..", "public", ruta.slice(1));
     if (fs.existsSync(archivo)) {
       const tipo = ruta.endsWith(".css") ? "text/css; charset=utf-8" : "text/javascript; charset=utf-8";
