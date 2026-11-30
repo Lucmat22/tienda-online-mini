@@ -1,0 +1,13 @@
+[
+  { "id": 1, "nombre": "Laptop Nova 14 pulgadas", "categoria": "computo", "precio": 649.99, "stock": 8, "descripcion": "Laptop ligera con 16 GB de RAM y SSD de 512 GB" },
+  { "id": 2, "nombre": "Mouse inalambrico M220", "categoria": "accesorios", "precio": 18.5, "stock": 40, "descripcion": "Mouse optico inalambrico con receptor USB" },
+  { "id": 3, "nombre": "Teclado mecanico K87", "categoria": "accesorios", "precio": 54.99, "stock": 25, "descripcion": "Teclado mecanico retroiluminado con switches azules" },
+  { "id": 4, "nombre": "Monitor LED 24 pulgadas", "categoria": "computo", "precio": 139.99, "stock": 12, "descripcion": "Monitor Full HD con panel IPS y borde delgado" },
+  { "id": 5, "nombre": "Audifonos bluetooth A500", "categoria": "audio", "precio": 39.99, "stock": 30, "descripcion": "Audifonos con cancelacion pasiva y 30 horas de bateria" },
+  { "id": 6, "nombre": "Parlante portatil P10", "categoria": "audio", "precio": 29.99, "stock": 22, "descripcion": "Parlante resistente a salpicaduras con bluetooth 5.0" },
+  { "id": 7, "nombre": "Disco SSD 1 TB", "categoria": "almacenamiento", "precio": 89.99, "stock": 18, "descripcion": "Unidad de estado solido NVMe de alta velocidad" },
+  { "id": 8, "nombre": "Memoria USB 128 GB", "categoria": "almacenamiento", "precio": 14.99, "stock": 60, "descripcion": "Pendrive USB 3.0 de metal" },
+  { "id": 9, "nombre": "Router wifi doble banda", "categoria": "redes", "precio": 47.5, "stock": 15, "descripcion": "Router inalambrico AC1200 para el hogar" },
+  { "id": 10, "nombre": "Camara web HD 1080p", "categoria": "accesorios", "precio": 34.99, "stock": 20, "descripcion": "Camara web con microfono y tapa de privacidad" },
+  { "id": 11, "nombre": "Cargador USB-C 65W", "categoria": "accesorios", "precio": 24.99, "stock": 35, "descripcion": "Cargador rapido compatible con laptops y celulares" }
+]
