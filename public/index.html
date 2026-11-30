@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tienda Online Mini</title>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header>
+<h1>Tienda Online Mini</h1>
+<p> Tecnologia para el hogar y la oficina</p>
+<a href="/admin.html">Admin</a>
+</header>
+<main>
+<section class="filtros">
+<input id="busqueda" type="search" placeholder="Buscar productos">
+<select id="categoria">
+<option value="">Todas las categorias</option>
+<option value="computo">Computo</option>
+<option value="accesorios">Accesorios</option>
+<option value="audio">Audio</option>
+<option value="almacenamiento">Almacenamiento</option>
+<option value="redes">Redes</option>
+</select>
+</section>
+<section id="catalogo" class="grid"></section>
+<aside>
+<h2>Carrito</h2>
+<ul id="carrito"></ul>
+<p id="totales"></p>
+<button id="vaciar">Vaciar carrito</button>
+<h3>Checkout</h3>
+<input id="nombre-cliente" placeholder="Nombre completo">
+<input id="email-cliente" placeholder="Correo">
+<input id="direccion-cliente" placeholder="Direccion">
+<input id="telefono-cliente" placeholder="Telefono (opcional)">
+<button id="confirmar">Confirmar compra</button>
+<p id="resultado"></p>
+</aside>
+</main>
+<script src="/app.js"></script>
+</body>
+</html>
